@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Méthode | GeoEnergy Insights</title>
+<meta name="description" content="Comment ces analyses sont produites, et ce qu&#x27;elles ne peuvent pas dire.">
+<link rel="icon" href="assets/images/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body class="">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete"><nav aria-label="Navigation principale">
+<a class="marque" href="index.html"><img src="assets/images/icone.svg" width="26" height="26" alt="">GeoEnergy Insights</a>
+<div class="menu"><a href="index.html#numeros">Numéros</a><a href="donnees.html">Données</a><a href="methode.html">Méthode</a><a href="a-propos.html">À propos</a></div>
+</nav></header>
+<main id="contenu">
+<div class="simple"><h1>Méthode</h1><p class="chapo">Comment ces analyses sont produites, et ce qu’elles ne peuvent pas dire.</p><div class="texte"><h2 id="sources">Sources</h2>
+<p>Seules des sources ouvertes et citables sont utilisées. Pour chaque numéro, les données sont figées et versionnées dans le dépôt. Elles sont téléchargeables sur la page <a href="donnees.html">Données</a>.</p>
+<div class="tableau"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Domaine</th>
+<th>Accès</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bruegel</td>
+<td>Importations de gaz de l’UE</td>
+<td>Jeu de données libre</td>
+</tr>
+<tr>
+<td>FRED (Réserve fédérale de Saint-Louis)</td>
+<td>Prix du pétrole</td>
+<td>CSV libre</td>
+</tr>
+<tr>
+<td>Yahoo Finance</td>
+<td>Prix du gaz TTF</td>
+<td>Cotations consultables</td>
+</tr>
+<tr>
+<td>Selectra, Kelwatt</td>
+<td>Prix de l’électricité en France</td>
+<td>Pages publiques</td>
+</tr>
+<tr>
+<td>LSEG, cité par Reuters</td>
+<td>Exportations de GNL américain</td>
+<td>Presse</td>
+</tr>
+<tr>
+<td>Copernicus Sentinel-2</td>
+<td>Images satellites</td>
+<td>Données libres</td>
+</tr>
+<tr>
+<td>Natural Earth</td>
+<td>Fonds de carte</td>
+<td>Domaine public</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="chaine-de-traitement">Chaîne de traitement</h2>
+<p>Les textes sont écrits en Markdown et les données conservées en CSV. Un script Python, <code>construire.py</code>, assemble les pages. Les graphiques sont dessinés dans le navigateur à partir de ces mêmes fichiers CSV, avec la bibliothèque Plotly.</p>
+<h2 id="ce-que-ces-analyses-ne-font-pas">Ce que ces analyses ne font pas</h2>
+<p>Elles ne prédisent pas. Une reconstitution de flux décrit un état et identifie des contraintes ; elle n’établit pas de scénario probabilisé.</p>
+<p>Elles ne remplacent pas l’accès terrain. Les données de flux agrégées masquent les arrangements bilatéraux, les réexportations et les stocks non déclarés.</p>
+<p>Elles portent une position. Le choix des séries représentées est un choix éditorial.</p>
+<h2 id="corrections">Corrections</h2>
+<p>Toute erreur factuelle signalée est corrigée, avec mention datée en bas de l’article concerné. L’historique Git conserve la version initiale.</p></div></div>
+</main>
+<footer class="pied"><div><p><strong>GeoEnergy Insights</strong> · bimensuel des marchés de l’énergie</p>
+<p>Code et données sur <a href="https://github.com/maximecrang/energy-insights">GitHub</a></p></div></footer>
+</body>
+</html>
