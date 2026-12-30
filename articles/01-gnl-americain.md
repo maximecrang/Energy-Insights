@@ -12,7 +12,7 @@ essentiel: Le GNL américain fournit 27,5 % du gaz européen au premier semestre
 
 ## Ce que montrent les flux
 
-En 2021, la Russie fournissait 43,5 % du gaz consommé par l'UE ; au premier semestre 2026, sa part est tombée à 13,8 %, portée par le seul TurkStream depuis la fermeture du transit ukrainien le 1er janvier 2025. Ces 29,7 points n'ont pas été captés par un seul remplaçant. Le GNL américain passe de 5,8 % à 27,5 %, mais la Norvège progresse davantage en valeur absolue, de 23,9 % à 31,4 %, et devient à ce stade le premier fournisseur de l'Europe. Deux trajectoires très différentes se cachent donc derrière un même chiffre de « remplacement ».
+En 2021, la Russie fournissait 43,5 % du gaz consommé par l'UE ; au premier semestre 2026, sa part est tombée à 13,8 %, portée par le seul TurkStream depuis la fermeture du transit ukrainien le 1er janvier 2025. Ces 29,7 points n'ont pas été captés par un seul remplaçant. Le GNL américain en gagne 21,7, de 5,8 % à 27,5 %. La Norvège progresse moins, de 23,9 % à 31,4 %, mais devient à ce stade le premier fournisseur de l'Europe. Deux trajectoires très différentes se cachent donc derrière un même chiffre de « remplacement ».
 
 [[graphique: flux]]
 
@@ -26,7 +26,7 @@ Face à cette contraction, la courbe américaine ne monte pas de façon linéair
 
 Un tableau de parts de marché suggère une diversification réussie : aucun fournisseur ne dépasse le tiers. Mais la concentration mesurée *par pays* masque la concentration *par mode contractuel*. La Norvège, désormais premier fournisseur, livre par gazoduc sous contrats pluriannuels indexés. Le GNL américain arrive par cargaisons réorientables : un méthanier en route vers Rotterdam peut virer vers l'Asie si le différentiel de prix le justifie. Ce sont deux dépendances de nature différente que la même statistique agrège.
 
-À cela s'ajoute une concentration silencieuse côté américain : cinq opérateurs de terminaux, Cheniere (Sabine Pass, Corpus Christi), Venture Global (Calcasieu Pass, Plaquemines), Sempra (Cameron), Freeport LNG et Cameron LNG, concentrent la quasi-totalité des cargaisons expédiées vers l'Europe. La diversité géographique côté fournisseurs masque une concentration industrielle côté offre.
+À cela s'ajoute une concentration silencieuse côté américain : quatre opérateurs de terminaux, Cheniere (Sabine Pass, Corpus Christi), Venture Global (Calcasieu Pass, Plaquemines), Sempra (Cameron LNG) et Freeport LNG, concentrent la quasi-totalité des cargaisons expédiées vers l'Europe. La diversité géographique côté fournisseurs masque une concentration industrielle côté offre.
 
 ## Marges de manœuvre
 
@@ -40,7 +40,7 @@ La demande, enfin, reste le levier le plus efficace et le moins discuté. La con
 
 ## Signaux faibles
 
-- Rio Grande LNG (Texas, tranches 1 et 2) et Port Arthur LNG (Louisiane, tranche 1) devraient démarrer en 2027 : à surveiller, la présence ou non de clauses de destination dans les contrats associés.
+- Rio Grande LNG (Texas, tranches 1 et 2) et Port Arthur LNG (Texas, tranche 1) devraient démarrer en 2027 : à surveiller, la présence ou non de clauses de destination dans les contrats associés.
 - Le différentiel TTF / JKM détermine la disponibilité réelle des cargaisons flexibles pour l'Europe ; un resserrement durable réoriente le GNL vers l'Asie.
 - La méthode de mesure du méthane amont adoptée par la Commission au titre du règlement 2024/1787 (applicable aux importations à partir de 2027) sera déterminante pour la compétitivité relative du GNL américain, dont l'intensité méthane varie fortement d'un producteur à l'autre.
 - TurkStream est désormais le seul gazoduc russe alimentant l'UE. Toute interruption, technique ou politique, retirerait environ 18 milliards de m³ annualisés du bilan hongrois, slovaque et bulgare.
