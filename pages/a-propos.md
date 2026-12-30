@@ -14,4 +14,4 @@ Les jeux de données de chaque numéro sont [téléchargeables](donnees.html), e
 
 ## Contact
 
-Code et données : [github.com/maximecrang/geoenergy](https://github.com/maximecrang/geoenergy)
+Code et données : [github.com/maximecrang/energy-insights](https://github.com/maximecrang/energy-insights)

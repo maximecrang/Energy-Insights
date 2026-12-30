@@ -13,7 +13,7 @@ import markdown
 
 RACINE = Path(__file__).parent
 DOCS = RACINE / "docs"
-DEPOT = "https://github.com/maximecrang/geoenergy"
+DEPOT = "https://github.com/maximecrang/energy-insights"
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 PLOTLY = ('<script defer src="https://cdn.jsdelivr.net/npm/plotly.js-basic-dist-min@4.4.0/plotly-basic.min.js" '
           'integrity="sha384-NsjWoGUjeD8u7vUi64XRbTEcZOsKkhPVZaveQXAejKz6/ZdTWSq982f+A0icC3kr" crossorigin="anonymous"></script>')
