@@ -1,3 +1,9 @@
+---
+adresse: a-propos
+titre: À propos
+chapo: Une publication indépendante sur les marchés de l'énergie et leurs implications géopolitiques.
+---
+
 **GeoEnergy Insights** paraît toutes les deux semaines. Chaque numéro suit un choc géopolitique jusqu'aux prix : les flux, les contrats, les factures.
 
 ## Le principe
@@ -18,6 +24,6 @@ Je suis actuellement élève à l'ESME, en majeure Management de la transition �
 
 ## Contact
 
-Code et données : [github.com/maximecrang/energy-insights](https://github.com/maximecrang/energy-insights)
-Linkedin : https://www.linkedin.com/in/maximecrang/
-Mail : maxime.crang@esme.fr
+- Code et données : [github.com/maximecrang/energy-insights](https://github.com/maximecrang/energy-insights)
+- LinkedIn : [linkedin.com/in/maximecrang](https://www.linkedin.com/in/maximecrang/)
+- Mail : [maxime.crang@esme.fr](mailto:maxime.crang@esme.fr)
